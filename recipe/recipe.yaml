@@ -28,7 +28,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - enpt
-    - polymer
+    - polymer <5  # v5 API not yet supported - https://gitlab.awi.de/phytooptics/acwater/-/work_items/30
     - netcdf4
     - numpy
     - pandas
